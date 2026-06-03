@@ -5,8 +5,6 @@ interfaz de chat que responde preguntas sobre un conjunto de documentos
 locales usando **Claude Opus 4.8**, con **recuperación por similitud** y
 **citas a la fuente exacta**.
 
-Pensada para grabar un video corto que muestre dominio del tema.
-
 ## ¿Qué demuestra?
 
 | Concepto | Cómo se ve en la demo |
@@ -69,21 +67,6 @@ pip install sentence-transformers
 
 El sistema lo detecta solo: la barra lateral mostrará el backend activo. La
 primera ejecución descargará el modelo `all-MiniLM-L6-v2` (~80 MB).
-
-## 🎬 Guion sugerido para el video (≈ 90 segundos)
-
-1. **Presenta la pantalla** (5 s): muestra la barra lateral — modelo
-   `claude-opus-4-8`, backend de recuperación y los documentos cargados.
-2. **Primera pregunta** (20 s): *"¿Cuánto cuesta el plan Enterprise y qué
-   incluye?"* — observa la respuesta apareciendo en streaming y abre la
-   **fuente citada** para mostrar que sale del documento real.
-3. **Pregunta de procedimiento** (20 s): *"¿Cómo roto una clave de API sin
-   cortar el servicio?"* — resalta que devuelve los pasos exactos del manual.
-4. **Repite una pregunta** (15 s): vuelve a hacer la misma consulta y señala la
-   métrica **"Caché leída"** > 0: el prompt caching está funcionando.
-5. **Pregunta fuera de alcance** (20 s): *"¿Nimbus tiene una app para iPhone?"*
-   — el asistente responde que no está en la documentación. Cierra explicando
-   que esto evita alucinaciones, clave en un RAG de producción.
 
 ## Notas técnicas
 
