@@ -1,0 +1,13 @@
+# --- Núcleo de la demo (instalación rápida y confiable) ---
+anthropic>=0.49
+streamlit>=1.40
+numpy>=1.26
+scikit-learn>=1.4
+python-dotenv>=1.0
+
+# --- Mejora opcional: embeddings semánticos ---
+# Descomenta la línea siguiente para usar embeddings semánticos reales
+# (all-MiniLM-L6-v2). Trae PyTorch (~2 GB) y descarga el modelo en el
+# primer arranque. Si NO lo instalas, el retriever usa TF-IDF
+# automáticamente y la demo funciona igual, sin descargas.
+# sentence-transformers>=3.0
